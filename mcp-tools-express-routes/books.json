@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "year": 1880
+  },
+  {
+    "id": "2",
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "year": 1867
+  }
+]
